@@ -1,4 +1,3 @@
-
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 
 const dist = new URL('../dist/', import.meta.url);
